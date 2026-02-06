@@ -1,4 +1,3 @@
-#go here  https://chatgpt.com/c/69850986-1c20-8325-95b0-dc433c2e33e3 and implement the streamlit application logic:
 
 import streamlit as st
 import matplotlib.pyplot as plt
@@ -119,6 +118,7 @@ if run_button:
         ax.set_ylabel("Value (log scale)")
         ax.set_title("Reverse-and-Add Sequence (Log Scale)")
         st.pyplot(fig)
+
 
 
 
